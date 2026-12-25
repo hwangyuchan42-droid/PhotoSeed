@@ -1,0 +1,1 @@
+976x548 ms 27.5 steps 5400 saved 4000 trained 256 elapsed 6.67 peak 397.02 MiB validation 17.364220 -> 17.347863 switched 1 state 2

@@ -1,0 +1,8 @@
+{
+  "used": 400,
+  "unique_heads": 48,
+  "caption_pairs_8x8_mse": 4845.87109375,
+  "shuffled_8x8_mse": 5596.4404296875,
+  "improvement_pct": 13.411551475524902,
+  "runtime_seconds": 68.68799999999828
+}

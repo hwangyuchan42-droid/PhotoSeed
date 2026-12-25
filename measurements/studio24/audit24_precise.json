@@ -1,0 +1,42 @@
+[
+  {
+    "prompt": "a passenger airplane flying in a clear blue sky",
+    "seed": 36,
+    "guide": false,
+    "nonzero_per_block": [
+      402653127,
+      402653138,
+      402653133,
+      402653136
+    ],
+    "affected_per_block": [
+      335853077,
+      338333795,
+      336808118,
+      336872809
+    ],
+    "nonzero": 1610612534,
+    "at_least": 1347867799,
+    "seconds": 22.7
+  },
+  {
+    "prompt": "길 위의 빨간 버스",
+    "seed": 36,
+    "guide": false,
+    "nonzero_per_block": [
+      402653127,
+      402653138,
+      402653133,
+      402653136
+    ],
+    "affected_per_block": [
+      359797536,
+      358279838,
+      357299898,
+      358888477
+    ],
+    "nonzero": 1610612534,
+    "at_least": 1434265749,
+    "seconds": 31.5
+  }
+]

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.gguf
+*.safetensors
+*.onnx
+*.f16
+*.dll
+*.exe
+*.npz
+cache*/
+build/
+dist/

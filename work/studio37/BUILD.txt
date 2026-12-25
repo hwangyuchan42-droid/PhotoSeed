@@ -1,0 +1,5 @@
+Windows x64, Python 3.11. Extract under work/studio37 in the existing PhotoSeed workspace.
+Requires numpy, opencv-python, pillow, pyinstaller. Existing ../intent13/lib/onnxruntime and ../studio15/weights/{encoder,decoder}.onnx and ../../outputs/PhotoSeed_18/engine including Fonts24 and local models required. External models are not included. Optional low-memory planner in engine: Qwen/Qwen3-0.6B-GGUF, revision 23749fefcc72300e3a2ad315e1317431b06b590a, Qwen3-0.6B-Q8_0.gguf. Add Xenova/clipseg-rd64-refined at revision 924dc94f85f58739f353f94258b33bc47eae4862 under engine/clipseg31 (tokenizer.json, preprocessor_config.json, config.json, onnx/model_quantized.onnx).
+python -X utf8 -m unittest test26 test28 test31 test32 testink32 test33 test34 test35 test36 test37
+python -m PyInstaller PhotoSeed_28.spec
+Keep PhotoSeed_37.exe and _PS28 next to engine.
